@@ -7,6 +7,7 @@
 "use client";
 
 import React, { useState, useEffect, useCallback } from "react";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { MessageCircle, ArrowUpRight, X } from "lucide-react";
 import { Container } from "@/components/Container";
@@ -20,6 +21,7 @@ const products = [
     id: "cat-1",
     name: "Tabung Reaksi & Gelas Laboratorium",
     category: "Alat Lab",
+    image: "/images/jual alat lab madiun.avif",
     catColor: "bg-blue-500/10 text-blue-600 border-blue-200/50",
     className: "col-span-2 aspect-[16/10] lg:row-span-2 lg:aspect-auto lg:h-full",
   },
@@ -27,6 +29,7 @@ const products = [
     id: "cat-2",
     name: "Jas Dokter Lengan Panjang",
     category: "Jas Dokter",
+    image: "/images/jual jas dokter di madiun.avif",
     catColor: "bg-violet-500/10 text-violet-600 border-violet-200/50",
     className: "col-span-1 aspect-[2/3] lg:aspect-[4/3]",
   },
@@ -34,6 +37,7 @@ const products = [
     id: "cat-3",
     name: "Jas Laboratorium Anti Kimia",
     category: "Jas Lab",
+    image: "/images/labolatorium di madiun.avif",
     catColor: "bg-emerald-500/10 text-emerald-600 border-emerald-200/50",
     className: "col-span-1 aspect-[2/3] lg:aspect-[4/3]",
   },
@@ -41,6 +45,7 @@ const products = [
     id: "cat-4",
     name: "Mikropipet & Alat Ukur Presisi",
     category: "Alat Lab",
+    image: "/images/alat lab di madiun.avif",
     catColor: "bg-blue-500/10 text-blue-600 border-blue-200/50",
     className: "col-span-1 aspect-square lg:row-span-2 lg:aspect-auto lg:h-full",
   },
@@ -48,6 +53,7 @@ const products = [
     id: "cat-5",
     name: "Sentrifuge Digital Laboratorium",
     category: "Alat Lab",
+    image: "/images/alat lab madiun.avif",
     catColor: "bg-blue-500/10 text-blue-600 border-blue-200/50",
     className: "col-span-1 aspect-square lg:col-span-2 lg:aspect-[16/9]",
   },
@@ -55,6 +61,7 @@ const products = [
     id: "cat-6",
     name: "Jas Dokter Lengan Pendek",
     category: "Jas Dokter",
+    image: "/images/baju oka di madiun.avif",
     catColor: "bg-violet-500/10 text-violet-600 border-violet-200/50",
     className: "col-span-2 aspect-[21/9] lg:col-span-1 lg:aspect-[4/3]",
   },
@@ -62,6 +69,7 @@ const products = [
     id: "cat-7",
     name: "Peralatan Sterilisasi & Autoklaf",
     category: "Alat Lab",
+    image: "/images/Perlengkapan medis lengkap.avif",
     catColor: "bg-blue-500/10 text-blue-600 border-blue-200/50",
     className: "col-span-1 aspect-[2/3] lg:col-span-2 lg:aspect-[16/9]",
   },
@@ -69,6 +77,7 @@ const products = [
     id: "cat-8",
     name: "Jas Lab Praktikum Kampus",
     category: "Jas Lab",
+    image: "/images/labolatorium.avif",
     catColor: "bg-emerald-500/10 text-emerald-600 border-emerald-200/50",
     className: "col-span-1 aspect-[2/3] lg:aspect-[4/3]",
   },
@@ -98,18 +107,20 @@ const CatalogCard = ({
       active:scale-[0.97] lg:active:scale-100 transition-all duration-300
       ${product.className}`}
   >
-    {/* Neumorphic shimmer base */}
+    {/* Neumorphic shimmer base (fallback) */}
     <div className="absolute inset-0 bg-gradient-to-br from-slate-100 via-slate-50/80 to-white" />
-    {/* Shimmer sweep */}
-    <div className="absolute inset-0 -translate-x-full animate-[shimmer_2.5s_infinite] bg-gradient-to-r from-transparent via-white/60 to-transparent" />
+    
+    {/* Actual Image */}
+    <Image 
+      src={product.image} 
+      alt={product.name} 
+      fill 
+      sizes="(max-width: 1024px) 50vw, 33vw" 
+      className="object-cover group-hover:scale-105 transition-transform duration-700" 
+    />
+    
     {/* Hover gradient (desktop) */}
-    <div className="absolute inset-0 bg-gradient-to-t from-slate-900/30 via-slate-900/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-
-    {/* Center placeholder */}
-    <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 opacity-[0.12] group-hover:opacity-[0.2] transition-opacity">
-      <div className="h-6 w-6 sm:h-8 sm:w-8 lg:h-10 lg:w-10 rounded-2xl bg-slate-400" />
-      <div className="h-1.5 sm:h-2 w-14 sm:w-20 rounded-full bg-slate-400" />
-    </div>
+    <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-slate-900/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
     {/* Category badge */}
     <div className="absolute top-2 left-2 sm:top-3 sm:left-3 z-10">
@@ -271,13 +282,17 @@ export const LabCatalog = () => {
                 className="relative w-full max-w-sm sm:max-w-lg aspect-[3/4] sm:aspect-[4/3] rounded-3xl overflow-hidden pointer-events-auto
                   shadow-[0_32px_64px_rgba(0,0,0,0.25)]"
               >
-                {/* Shimmer content */}
+                {/* Fallback background */}
                 <div className="absolute inset-0 bg-gradient-to-br from-slate-100 via-slate-50 to-white" />
-                <div className="absolute inset-0 -translate-x-full animate-[shimmer_2.5s_infinite] bg-gradient-to-r from-transparent via-white/60 to-transparent" />
-                <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 opacity-[0.12]">
-                  <div className="h-12 w-12 rounded-2xl bg-slate-400" />
-                  <div className="h-2.5 w-24 rounded-full bg-slate-400" />
-                </div>
+                
+                {/* Image */}
+                <Image 
+                  src={expandedProduct.image} 
+                  alt={expandedProduct.name} 
+                  fill 
+                  sizes="(max-width: 768px) 100vw, 50vw" 
+                  className="object-cover" 
+                />
 
                 {/* Category badge */}
                 <div className="absolute top-4 left-4 z-10">

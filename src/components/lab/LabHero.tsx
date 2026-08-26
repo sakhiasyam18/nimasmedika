@@ -7,6 +7,7 @@
 "use client";
 
 import React, { useState, useEffect, useCallback } from "react";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { Container } from "@/components/Container";
 import { ShieldCheck, Star, Truck, Clock, X } from "lucide-react";
@@ -34,16 +35,22 @@ const itemVariants = {
 // Desktop (4 cols): Bento layout with row-span
 const collageItems = [
   { id: "hero-1", label: "Alat Lab", subtitle: "Peralatan Laboratorium Medis",
+    image: "/images/jual alat lab madiun.avif",
     className: "col-span-2 aspect-[16/10] lg:row-span-2 lg:aspect-auto lg:h-full" },
   { id: "hero-2", label: "Jas Dokter", subtitle: "Profesional & Nyaman",
+    image: "/images/jual jas dokter di madiun.avif",
     className: "col-span-1 aspect-[2/3] lg:col-span-2 lg:aspect-[16/9]" },
   { id: "hero-3", label: undefined, subtitle: undefined,
+    image: "/images/baju oka di madiun.avif",
     className: "col-span-1 aspect-[2/3] lg:aspect-[4/3]" },
   { id: "hero-4", label: "Jas Lab", subtitle: "Anti Kimia & Tahan Lama",
+    image: "/images/labolatorium.avif",
     className: "col-span-1 aspect-square lg:row-span-2 lg:aspect-auto lg:h-full" },
   { id: "hero-5", label: undefined, subtitle: undefined,
+    image: "/images/alat lab di madiun.avif",
     className: "col-span-1 aspect-square lg:col-span-2 lg:aspect-[16/9]" },
   { id: "hero-6", label: undefined, subtitle: undefined,
+    image: "/images/alat lab madiun.avif",
     className: "col-span-2 aspect-[21/9] lg:col-span-1 lg:aspect-square" },
 ];
 
@@ -66,17 +73,20 @@ const ShimmerCard = ({
     className={`group relative overflow-hidden rounded-2xl sm:rounded-3xl cursor-pointer
       active:scale-[0.97] lg:active:scale-100 transition-transform ${item.className}`}
   >
-    {/* Neumorphic base */}
+    {/* Neumorphic base (fallback background) */}
     <div className="absolute inset-0 bg-gradient-to-br from-slate-100 via-slate-50 to-white shadow-[inset_3px_3px_6px_rgba(0,0,0,0.05),inset_-3px_-3px_6px_rgba(255,255,255,0.9)]" />
-    {/* Shimmer sweep */}
-    <div className="absolute inset-0 -translate-x-full animate-[shimmer_2.2s_infinite] bg-gradient-to-r from-transparent via-white/70 to-transparent" />
+    
+    {/* Actual Image */}
+    <Image 
+      src={item.image} 
+      alt={item.subtitle || item.label || "Katalog Nimas Medika"} 
+      fill 
+      sizes="(max-width: 1024px) 50vw, 25vw" 
+      className="object-cover group-hover:scale-105 transition-transform duration-700" 
+    />
+    
     {/* Glass overlay on hover (desktop) */}
-    <div className="absolute inset-0 bg-gradient-to-t from-slate-900/20 via-transparent to-white/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-    {/* Center placeholder */}
-    <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 sm:gap-3 opacity-[0.15] group-hover:opacity-[0.25] transition-opacity">
-      <div className="h-6 w-6 sm:h-8 sm:w-8 lg:h-10 lg:w-10 rounded-2xl bg-slate-300/80" />
-      <div className="h-1.5 sm:h-2 w-14 sm:w-20 rounded-full bg-slate-300/60" />
-    </div>
+    <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-slate-900/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
     {/* Label badge */}
     {item.label && (
       <div className="absolute bottom-2.5 left-2.5 sm:bottom-4 sm:left-4 z-10">
@@ -265,16 +275,20 @@ export const LabHero = () => {
                 className="relative w-full max-w-sm sm:max-w-lg aspect-[3/4] sm:aspect-[4/3] rounded-3xl overflow-hidden pointer-events-auto
                   shadow-[0_32px_64px_rgba(0,0,0,0.25)]"
               >
-                {/* Shimmer content */}
+                {/* Fallback background */}
                 <div className="absolute inset-0 bg-gradient-to-br from-slate-100 via-slate-50 to-white shadow-[inset_3px_3px_6px_rgba(0,0,0,0.05),inset_-3px_-3px_6px_rgba(255,255,255,0.9)]" />
-                <div className="absolute inset-0 -translate-x-full animate-[shimmer_2.2s_infinite] bg-gradient-to-r from-transparent via-white/70 to-transparent" />
-                <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 opacity-[0.12]">
-                  <div className="h-12 w-12 rounded-2xl bg-slate-300/80" />
-                  <div className="h-2.5 w-24 rounded-full bg-slate-300/60" />
-                </div>
+                
+                {/* Image */}
+                <Image 
+                  src={expandedItem.image} 
+                  alt={expandedItem.subtitle || expandedItem.label || "Katalog Nimas Medika"} 
+                  fill 
+                  sizes="(max-width: 768px) 100vw, 50vw" 
+                  className="object-cover" 
+                />
 
                 {/* Info overlay */}
-                <div className="absolute bottom-0 inset-x-0 z-10 p-6 bg-gradient-to-t from-black/30 via-black/10 to-transparent">
+                <div className="absolute bottom-0 inset-x-0 z-10 p-6 bg-gradient-to-t from-black/60 via-black/30 to-transparent">
                   {expandedItem.label && (
                     <h3 className="text-2xl font-bold text-white mb-1">{expandedItem.label}</h3>
                   )}
