@@ -13,32 +13,32 @@ const reasons = [
   {
     icon: BadgeCheck,
     title: "Produk Original & Tersertifikasi",
-    description: "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore.",
+    description: "Semua alat laboratorium dan instrumen medis yang kami jual dijamin 100% keasliannya dan memiliki sertifikasi standar kesehatan resmi.",
   },
   {
     icon: Package,
     title: "Stok Lengkap & Siap Kirim",
-    description: "Lorem ipsum dolor sit amet consectetur adipiscing elit ut enim ad minim veniam quis nostrud.",
+    description: "Dari jas dokter (sneli), baju jaga (scrub), jas lab, hingga tabung reaksi tersedia lengkap dan siap diantar ke lokasi Anda di Madiun.",
   },
   {
     icon: MessageCircle,
     title: "Konsultasi Gratis via WhatsApp",
-    description: "Lorem ipsum dolor sit amet consectetur adipiscing elit duis aute irure dolor in reprehenderit.",
+    description: "Bingung memilih ukuran jas atau spesifikasi alat lab? Jangan ragu hubungi admin kami untuk konsultasi kebutuhan medis Anda secara gratis.",
   },
   {
     icon: MapPin,
     title: "Toko Fisik di Madiun",
-    description: "Lorem ipsum dolor sit amet consectetur adipiscing elit excepteur sint occaecat cupidatat non.",
+    description: "Kunjungi langsung toko Nimas Medika Alkes di Jl. Kapten Tendean No. 68, Taman, Madiun untuk mengecek dan mencoba kualitas barang.",
   },
   {
     icon: Clock,
     title: "Buka Setiap Hari 06.00–22.00",
-    description: "Lorem ipsum dolor sit amet consectetur adipiscing elit sunt in culpa qui officia deserunt.",
+    description: "Kami siap sedia melayani kebutuhan darurat alat medis, jas praktikum, maupun tabung oksigen setiap hari dari pagi hingga malam.",
   },
   {
     icon: Tag,
     title: "Harga Terjangkau & Transparan",
-    description: "Lorem ipsum dolor sit amet consectetur adipiscing elit mollit anim id est laborum dolor.",
+    description: "Dapatkan harga grosir dan eceran terbaik untuk mahasiswa praktikum maupun pengadaan alat klinik, tanpa biaya tersembunyi.",
   },
 ];
 
@@ -73,14 +73,12 @@ export const LabWhyChoose = () => {
             Mengapa Nimas Medika?
           </p>
           <h2 className="text-2xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">
-            Kepercayaan yang Sudah{" "}
+            Kebutuhan Alat Lab & Jas Dokter{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4E71FF] to-[#8DD8FF]">
-              Teruji
+              Terlengkap di Madiun
             </span>
           </h2>
-          <p className="mt-3 sm:mt-4 text-gray-500 max-w-2xl mx-auto text-sm sm:text-base">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-          </p>
+
         </motion.div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">

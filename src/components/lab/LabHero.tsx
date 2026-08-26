@@ -13,10 +13,10 @@ import { ShieldCheck, Star, Truck, Clock, X } from "lucide-react";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 const trustBadges = [
-  { icon: Clock, label: "Buka 06.00 – 22.00", description: "Setiap hari tanpa libur" },
-  { icon: Star, label: "Produk Berkualitas", description: "Standar medis & laboratorium" },
-  { icon: Truck, label: "Siap Dikirim", description: "Layanan antar area Madiun" },
-  { icon: ShieldCheck, label: "Terdaftar KEMENKES", description: "Produk original & aman" },
+  { icon: Clock, label: "Buka 06.00 – 22.00", description: "Setiap hari untuk kebutuhan mendesak" },
+  { icon: Star, label: "Pilihan Alat Medis Lengkap", description: "Alat kesehatan, laboratorium & jas dokter" },
+  { icon: Truck, label: "Pesan & Antar ke Rumah", description: "Melayani area Kota Madiun dan sekitarnya" },
+  { icon: ShieldCheck, label: "Pelayanan Cepat & Responsif", description: "Siap membantu Via WhatsApp" },
 ];
 
 const containerVariants = {
@@ -148,11 +148,11 @@ export const LabHero = () => {
 
             <div className="mt-4 sm:mt-6 text-sm sm:text-lg leading-6 sm:leading-8 text-gray-600 space-y-2.5 sm:space-y-4">
               <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                Cari alat laboratorium Madiun, jas dokter, atau jas lab Madiun? Nimas Medika menyediakan berbagai perlengkapan laboratorium, jas dokter, dan kebutuhan medis lainnya dan bisa dicoba di tempat sesuai kebutuhan.
               </p>
               <p>
                 <strong className="text-primary">Nimas Medika Alkes</strong> menyediakan{" "}
-                <strong className="text-gray-900">alat laboratorium medis</strong>,{" "}
+                <strong className="text-gray-900">alat laboratorium</strong>,{" "}
                 <strong className="text-gray-900">jas dokter Madiun</strong>, dan{" "}
                 <strong className="text-gray-900">jas lab Madiun</strong> dengan harga terjangkau dan kualitas terjamin.
               </p>

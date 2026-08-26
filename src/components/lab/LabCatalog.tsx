@@ -206,7 +206,7 @@ export const LabCatalog = () => {
             </span>
           </h2>
           <p className="mt-3 sm:mt-4 text-gray-500 max-w-2xl mx-auto text-sm sm:text-base">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Semua produk tersedia langsung, bisa dicek ke toko atau pesan via WhatsApp.
+            Lihat berbagai koleksi jas dokter, jas lab praktikum, baju operasi (scrub), hingga instrumen medis yang kami sediakan. Stok tersedia langsung di toko Madiun atau siap antar via pesan WhatsApp.
           </p>
           <p className="mt-1 text-[10px] sm:text-xs text-gray-400">Klik produk untuk memperbesar</p>
         </motion.div>

@@ -7,15 +7,13 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { FlaskConical, Shirt, Stethoscope } from "lucide-react";
 import { Container } from "@/components/Container";
 
 const services = [
   {
-    icon: FlaskConical,
     title: "Alat Laboratorium Medis",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      "Perlengkapan laboratorium untuk kebutuhan klinik, praktik, pendidikan, dan fasilitas kesehatan, mulai dari pipet, corong kaca, gelas kimia, labu Erlenmeyer, tabung reaksi, gelas ukur, buret, neraca analitik, pH meter, Bunsen burner, hot plate stirrer, rak tabung reaksi, statif, klem, hingga berbagai alat laboratorium medis lainnya.",
     tags: ["Mikropipet", "Sentrifuge", "Tabung Reaksi", "Gelas Ukur", "Bunsen Burner"],
     gradient: "from-blue-500/8 via-cyan-500/5 to-transparent",
     iconBg: "from-blue-500/15 to-cyan-400/10",
@@ -23,22 +21,20 @@ const services = [
     borderHover: "hover:border-blue-300/40",
   },
   {
-    icon: Stethoscope,
-    title: "Jas Dokter Madiun",
+    title: "Jas Dokter & Pakaian Medis",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
-    tags: ["Lengan Panjang", "Lengan Pendek", "All Size S–XXL", "Custom Order", "Grosir"],
+      "Menyediakan jas dokter (sneli) lengan pendek untuk praktik klinik/puskesmas dan lengan panjang untuk dokter spesialis. Tersedia potongan khusus pria (lurus) dan wanita (fit body). Sedia juga baju jaga (scrub) dan jas operasi (outer) berkualitas.",
+    tags: ["Jas Dokter (Sneli)", "Jas Spesialis", "Baju Jaga (Scrub)", "Jas Operasi", "Pria & Wanita"],
     gradient: "from-violet-500/8 via-purple-500/5 to-transparent",
     iconBg: "from-violet-500/15 to-purple-400/10",
     iconColor: "text-violet-600",
     borderHover: "hover:border-violet-300/40",
   },
   {
-    icon: Shirt,
     title: "Jas Lab Praktikum",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-    tags: ["Bahan Tebal", "Anti Kimia", "Lengan Panjang", "Stok Lengkap", "Untuk Kampus"],
+      "Jas laboratorium berwarna putih bersih berbahan katun atau poliester tebal. Dirancang khusus untuk melindungi pakaian dan tubuh dari paparan cairan kimia berbahaya maupun kuman saat melakukan pemeriksaan lab atau praktikum.",
+    tags: ["Katun / Poliester", "Anti Kimia", "Lengan Panjang", "Standar Medis", "Lab & Kampus"],
     gradient: "from-emerald-500/8 via-teal-500/5 to-transparent",
     iconBg: "from-emerald-500/15 to-teal-400/10",
     iconColor: "text-emerald-600",
@@ -70,12 +66,12 @@ export const LabServices = () => {
           className="text-center mb-10 sm:mb-14"
         >
           <p className="text-xs sm:text-sm font-semibold text-primary uppercase tracking-widest mb-2 sm:mb-3">
-            Layanan Kami
+            LAYANAN NIMAS MEDIKA
           </p>
           <h2 className="text-2xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">
-            Satu Toko, Semua Kebutuhan{" "}
+            Kebutuhan Medis & Laboratorium{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4E71FF] to-[#8DD8FF]">
-              Medis & Lab
+              Lengkap di Madiun
             </span>
           </h2>
           <p className="mt-3 sm:mt-4 text-gray-500 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
@@ -101,12 +97,7 @@ export const LabServices = () => {
               {/* Gradient overlay */}
               <div className={`absolute inset-0 rounded-2xl sm:rounded-3xl bg-gradient-to-br ${service.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none`} />
 
-              {/* Icon */}
-              <div className="relative">
-                <div className={`inline-flex items-center justify-center h-14 w-14 rounded-2xl bg-gradient-to-br ${service.iconBg} ${service.iconColor} shadow-sm mb-6 group-hover:scale-110 transition-transform duration-300`}>
-                  <service.icon className="h-7 w-7" />
-                </div>
-              </div>
+
 
               {/* Content */}
               <div className="relative">
