@@ -14,32 +14,32 @@ const faqs = [
   {
     question: "Apakah Nimas Medika menjual alat laboratorium di Madiun?",
     answer:
-      "Ya, Nimas Medika Alkes menyediakan berbagai alat laboratorium medis dan praktikum di Madiun. Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Kami siap melayani kebutuhan alat lab untuk rumah sakit, klinik, maupun kampus.",
+      "Ya, Nimas Medika Alkes menyediakan berbagai perlengkapan dan instrumen laboratorium medis secara lengkap di wilayah Madiun. Mulai dari mikropipet, sentrifuge, tabung reaksi, autoklaf, hingga gelas ukur. Kami siap melayani pengadaan alat lab untuk kebutuhan rumah sakit, klinik, puskesmas, maupun praktikum kampus.",
   },
   {
     question: "Jas dokter ukuran apa saja yang tersedia di Nimas Medika Madiun?",
     answer:
-      "Nimas Medika menyediakan jas dokter berbagai ukuran mulai dari S hingga XXL. Lorem ipsum dolor sit amet consectetur adipiscing elit ut enim ad minim veniam quis nostrud exercitation ullamco laboris. Tersedia jas dokter lengan pendek dan panjang untuk kebutuhan medis profesional.",
+      "Nimas Medika menyediakan jas dokter (sneli) dalam berbagai ukuran mulai dari S, M, L, XL, hingga XXL (big size), dengan potongan khusus lurus untuk pria dan fit-body untuk wanita. Tersedia varian jas lengan pendek untuk praktik klinik harian, dan lengan panjang untuk dokter spesialis.",
   },
   {
     question: "Berapa harga jas lab di Madiun?",
     answer:
-      "Harga jas lab di Nimas Medika sangat terjangkau dan kompetitif. Lorem ipsum dolor sit amet consectetur adipiscing elit duis aute irure dolor in reprehenderit in voluptate velit esse cillum. Silakan hubungi kami via WhatsApp untuk mendapatkan informasi harga terkini.",
+      "Harga jas lab praktikum di Nimas Medika sangat terjangkau, cocok untuk kantong mahasiswa maupun pembelian grosir untuk instansi kesehatan. Mulai harga Rp 100.000 hingga Rp 300.000. Kami menyediakan jas lab berbahan tebal (katun & poliester) yang tahan kimia.",
   },
   {
-    question: "Apakah bisa memesan alat lab secara online dari luar Madiun?",
+    question: "Apakah bisa memesan jas medis & alat lab dari luar kota Madiun?",
     answer:
-      "Tentu saja! Nimas Medika melayani pemesanan online dan pengiriman ke seluruh wilayah. Lorem ipsum dolor sit amet consectetur adipiscing elit excepteur sint occaecat cupidatat non proident sunt in culpa. Hubungi kami via WhatsApp untuk detail pemesanan dan ongkos kirim.",
+      "Tentu saja! Nimas Medika melayani pemesanan online untuk alat laboratorium, jas dokter, jas operasi, dan baju jaga (scrub), dengan pengiriman yang aman ke seluruh wilayah Indonesia (termasuk Ngawi, Magetan, Ponorogo, Pacitan). Atau Kunjungi nimasmedika di shopee.",
   },
   {
     question: "Apakah produk jas dokter dan alat lab di Nimas Medika original?",
     answer:
-      "Semua produk yang kami jual adalah original dan berkualitas tinggi, terdaftar di KEMENKES. Lorem ipsum dolor sit amet consectetur adipiscing elit mollit anim id est laborum. Kami berkomitmen untuk menyediakan produk medis yang aman dan terpercaya untuk tenaga kesehatan.",
+      "Semua alat lab dan baju medis yang kami jual dijamin 100% original, memenuhi standar klinis, dan memiliki sertifikasi izin edar KEMENKES RI. Kami berkomitmen untuk selalu menyediakan alat kesehatan yang akurat, aman, dan awet untuk operasional harian tenaga kesehatan.",
   },
   {
     question: "Bagaimana cara memesan jas lab atau alat lab di Nimas Medika?",
     answer:
-      "Pemesanan sangat mudah! Anda bisa langsung datang ke toko kami di Jl. Kapten Tendean No. 68 Madiun, atau pesan via WhatsApp. Lorem ipsum dolor sit amet consectetur adipiscing elit nisi ut aliquip ex ea commodo consequat. Tim kami siap membantu Anda setiap hari pukul 06.00–22.00.",
+      "Pemesanan sangat mudah! Anda bisa berbelanja langsung ke toko fisik Nimas Medika Alkes di Jl. Kapten Tendean No. 68, Madiun. Untuk lebih praktis, Anda bisa pesan instan via WhatsApp (melayani pesan-antar/delivery area Madiun). Toko kami buka setiap hari Senin-Minggu dari jam 06.00 - 22.00 WIB.",
   },
 ];
 
