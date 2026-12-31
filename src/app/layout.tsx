@@ -26,7 +26,7 @@ export const viewport: Viewport = {
 
 // METADATA SEO & AEO
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.nimasmedika.com"), // Penting untuk absolute URL resolve
+  metadataBase: new URL("https://nimasmedika.com"), // Konsisten dengan canonical, sitemap.xml, dan robots.txt
   title: "Nimas Medika - Toko Alat Kesehatan & Tabung Oksigen di Madiun", // Dipertajam sedikit
   description:
     "Nimas Medika Madiun: Toko alat kesehatan (alkes) terlengkap, melayani jual, beli, sewa, dan isi ulang tabung oksigen 24 jam dengan layanan pesan antar.",

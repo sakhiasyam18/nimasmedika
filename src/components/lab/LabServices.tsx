@@ -75,7 +75,7 @@ export const LabServices = () => {
             </span>
           </h2>
           <p className="mt-3 sm:mt-4 text-gray-500 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Kami menyediakan alat kesehatan dan laboratorium lengkap di Madiun.
+            Kami menyediakan berbagai perlengkapan alat kesehatan, jas medis, dan instrumen laboratorium lengkap di Madiun.
           </p>
         </motion.div>
 

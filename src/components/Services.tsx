@@ -27,7 +27,7 @@ const services = [
     description: "Cek Gula Darah | Kolesterol | Asam Urat | Perlengkapan Bidan",
     details:
       "Pusat alat laboratorium dan kebidanan terlengkap. Tersedia jasa pengecekan kesehatan ditempat.",
-    imageSrc: "/images/jual alat lab madiun.avif",
+    imageSrc: "/images/jual-alat-lab-madiun.avif",
   },
   {
     name: "Layanan Pesan Antar",

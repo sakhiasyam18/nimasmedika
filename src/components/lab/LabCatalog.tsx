@@ -15,21 +15,23 @@ import { buildWhatsAppUrl } from "@/lib/whatsapp";
 
 // ===== Product Data =====
 // Mobile (2 cols): Wide → Portrait×2 → Square×2 → Wide → Portrait×2
-// Desktop (3 cols): Bento with row-span
+// Desktop (3 cols): Seamless Bento layout without grid gaps
 const products = [
   {
     id: "cat-1",
     name: "Tabung Reaksi & Gelas Laboratorium",
     category: "Alat Lab",
-    image: "/images/jual alat lab madiun.avif",
+    alt: "Etalase tabung reaksi, corong kaca, mortir, dan peralatan laboratorium medis di Nimas Medika Madiun",
+    image: "/images/etalase-alat-laboratorium-medis-madiun.avif",
     catColor: "bg-blue-500/10 text-blue-600 border-blue-200/50",
-    className: "col-span-2 aspect-[16/10] lg:row-span-2 lg:aspect-auto lg:h-full",
+    className: "col-span-2 aspect-[16/10] lg:col-span-1 lg:row-span-2 lg:aspect-auto lg:h-full",
   },
   {
     id: "cat-2",
     name: "Jas Dokter Lengan Panjang",
     category: "Jas Dokter",
-    image: "/images/jual jas dokter di madiun.avif",
+    alt: "Jas dokter lengan panjang putih terbungkus plastik rapi di toko Nimas Medika Madiun",
+    image: "/images/jas-dokter-lengan-panjang-madiun.avif",
     catColor: "bg-violet-500/10 text-violet-600 border-violet-200/50",
     className: "col-span-1 aspect-[2/3] lg:aspect-[4/3]",
   },
@@ -37,49 +39,55 @@ const products = [
     id: "cat-3",
     name: "Jas Laboratorium Anti Kimia",
     category: "Jas Lab",
-    image: "/images/labolatorium di madiun.avif",
+    alt: "Lemari display jas laboratorium dan jas dokter putih lengkap di Nimas Medika Madiun",
+    image: "/images/lemari-display-jas-dokter-jas-lab-madiun.avif",
     catColor: "bg-emerald-500/10 text-emerald-600 border-emerald-200/50",
     className: "col-span-1 aspect-[2/3] lg:aspect-[4/3]",
   },
   {
     id: "cat-4",
-    name: "Mikropipet & Alat Ukur Presisi",
+    name: "Labu Erlenmeyer & Alat Ukur Presisi",
     category: "Alat Lab",
-    image: "/images/alat lab di madiun.avif",
+    alt: "Koleksi labu erlenmeyer Pyrex, Schott Duran, Iwaki, dan pipet kaca di Nimas Medika Madiun",
+    image: "/images/labu-erlenmeyer-pyrex-duran-iwaki-madiun.avif",
     catColor: "bg-blue-500/10 text-blue-600 border-blue-200/50",
-    className: "col-span-1 aspect-square lg:row-span-2 lg:aspect-auto lg:h-full",
+    className: "col-span-1 aspect-square lg:col-span-2 lg:aspect-[16/9]",
   },
   {
     id: "cat-5",
-    name: "Sentrifuge Digital Laboratorium",
+    name: "Gelas Ukur & Pipet Laboratorium",
     category: "Alat Lab",
-    image: "/images/alat lab madiun.avif",
+    alt: "Gelas ukur kaca laboratorium terbungkus rapi siap pakai di Nimas Medika Madiun",
+    image: "/images/gelas-ukur-kaca-laboratorium-madiun.avif",
     catColor: "bg-blue-500/10 text-blue-600 border-blue-200/50",
-    className: "col-span-1 aspect-square lg:col-span-2 lg:aspect-[16/9]",
+    className: "col-span-1 aspect-square lg:aspect-auto lg:h-full",
   },
   {
     id: "cat-6",
     name: "Jas Dokter Lengan Pendek",
     category: "Jas Dokter",
-    image: "/images/baju oka di madiun.avif",
+    alt: "Jas dokter lengan pendek pria dan wanita berbagai ukuran di etalase Nimas Medika Madiun",
+    image: "/images/jas-dokter-lengan-pendek-madiun.avif",
     catColor: "bg-violet-500/10 text-violet-600 border-violet-200/50",
-    className: "col-span-2 aspect-[21/9] lg:col-span-1 lg:aspect-[4/3]",
+    className: "col-span-2 aspect-[21/9] lg:col-span-2 lg:aspect-[12/5]",
   },
   {
     id: "cat-7",
-    name: "Peralatan Sterilisasi & Autoklaf",
+    name: "Gelas Beaker Pyrex & Perlengkapan Lab",
     category: "Alat Lab",
-    image: "/images/Perlengkapan medis lengkap.avif",
+    alt: "Gelas beaker Pyrex 500 ml dan perlengkapan gelas lab di Nimas Medika Madiun",
+    image: "/images/gelas-beaker-pyrex-500ml-madiun.avif",
     catColor: "bg-blue-500/10 text-blue-600 border-blue-200/50",
-    className: "col-span-1 aspect-[2/3] lg:col-span-2 lg:aspect-[16/9]",
+    className: "col-span-1 aspect-[4/5] lg:col-span-2 lg:aspect-[12/5]",
   },
   {
     id: "cat-8",
     name: "Jas Lab Praktikum Kampus",
     category: "Jas Lab",
-    image: "/images/labolatorium.avif",
+    alt: "Stok jas lab praktikum kampus ukuran S sampai XXL di Nimas Medika Madiun",
+    image: "/images/jas-lab-praktikum-kampus-madiun.avif",
     catColor: "bg-emerald-500/10 text-emerald-600 border-emerald-200/50",
-    className: "col-span-1 aspect-[2/3] lg:aspect-[4/3]",
+    className: "col-span-1 aspect-[4/5] lg:aspect-auto lg:h-full",
   },
 ];
 
@@ -113,7 +121,8 @@ const CatalogCard = ({
     {/* Actual Image */}
     <Image 
       src={product.image} 
-      alt={product.name} 
+      alt={product.alt} 
+      title={product.name}
       fill 
       sizes="(max-width: 1024px) 50vw, 33vw" 
       className="object-cover group-hover:scale-105 transition-transform duration-700" 
@@ -288,7 +297,7 @@ export const LabCatalog = () => {
                 {/* Image */}
                 <Image 
                   src={expandedProduct.image} 
-                  alt={expandedProduct.name} 
+                  alt={expandedProduct.alt} 
                   fill 
                   sizes="(max-width: 768px) 100vw, 50vw" 
                   className="object-cover" 

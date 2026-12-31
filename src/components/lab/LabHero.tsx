@@ -17,7 +17,7 @@ const trustBadges = [
   { icon: Clock, label: "Buka 06.00 – 22.00", description: "Setiap hari untuk kebutuhan mendesak" },
   { icon: Star, label: "Pilihan Alat Medis Lengkap", description: "Alat kesehatan, laboratorium & jas dokter" },
   { icon: Truck, label: "Pesan & Antar ke Rumah", description: "Melayani area Kota Madiun dan sekitarnya" },
-  { icon: ShieldCheck, label: "Pelayanan Cepat & Responsif", description: "Siap membantu Via WhatsApp" },
+  { icon: ShieldCheck, label: "Pelayanan Cepat & Responsif", description: "Siap membantu via WhatsApp" },
 ];
 
 const containerVariants = {
@@ -35,22 +35,28 @@ const itemVariants = {
 // Desktop (4 cols): Bento layout with row-span
 const collageItems = [
   { id: "hero-1", label: "Alat Lab", subtitle: "Peralatan Laboratorium Medis",
-    image: "/images/jual alat lab madiun.avif",
+    alt: "Etalase labu erlenmeyer Pyrex, Schott Duran, Iwaki, dan pipet kaca di Nimas Medika Madiun",
+    image: "/images/labu-erlenmeyer-pyrex-duran-iwaki-madiun.avif",
     className: "col-span-2 aspect-[16/10] lg:row-span-2 lg:aspect-auto lg:h-full" },
   { id: "hero-2", label: "Jas Dokter", subtitle: "Profesional & Nyaman",
-    image: "/images/jual jas dokter di madiun.avif",
+    alt: "Jas dokter lengan panjang dan pendek putih terbungkus rapi di Nimas Medika Madiun",
+    image: "/images/jas-dokter-lengan-panjang-madiun.avif",
     className: "col-span-1 aspect-[2/3] lg:col-span-2 lg:aspect-[16/9]" },
   { id: "hero-3", label: undefined, subtitle: undefined,
-    image: "/images/baju oka di madiun.avif",
+    alt: "Lemari kaca display jas dokter dan jas laboratorium ukuran S hingga XXL di Nimas Medika Madiun",
+    image: "/images/lemari-display-jas-dokter-jas-lab-madiun.avif",
     className: "col-span-1 aspect-[2/3] lg:aspect-[4/3]" },
   { id: "hero-4", label: "Jas Lab", subtitle: "Anti Kimia & Tahan Lama",
-    image: "/images/labolatorium.avif",
+    alt: "Deretan jas lab praktikum kampus dan jas dokter pria wanita di toko Nimas Medika Madiun",
+    image: "/images/jas-lab-praktikum-kampus-madiun.avif",
     className: "col-span-1 aspect-square lg:row-span-2 lg:aspect-auto lg:h-full" },
   { id: "hero-5", label: undefined, subtitle: undefined,
-    image: "/images/alat lab di madiun.avif",
+    alt: "Koleksi labu erlenmeyer kaca Schott Duran, Iwaki, dan Pyrex di etalase Nimas Medika Madiun",
+    image: "/images/erlenmeyer-schott-duran-iwaki-madiun.avif",
     className: "col-span-1 aspect-square lg:col-span-2 lg:aspect-[16/9]" },
   { id: "hero-6", label: undefined, subtitle: undefined,
-    image: "/images/alat lab madiun.avif",
+    alt: "Meja display alat laboratorium gelas, erlenmeyer, dan tabung reaksi di Nimas Medika Madiun",
+    image: "/images/alat-lab-madiun-nimas-medika.avif",
     className: "col-span-2 aspect-[21/9] lg:col-span-1 lg:aspect-square" },
 ];
 
@@ -58,10 +64,12 @@ const collageItems = [
 const ShimmerCard = ({
   item,
   delay,
+  priority = false,
   onTap,
 }: {
   item: (typeof collageItems)[0];
   delay: number;
+  priority?: boolean;
   onTap: () => void;
 }) => (
   <motion.div
@@ -79,8 +87,9 @@ const ShimmerCard = ({
     {/* Actual Image */}
     <Image 
       src={item.image} 
-      alt={item.subtitle || item.label || "Katalog Nimas Medika"} 
+      alt={item.alt} 
       fill 
+      priority={priority}
       sizes="(max-width: 1024px) 50vw, 25vw" 
       className="object-cover group-hover:scale-105 transition-transform duration-700" 
     />
@@ -243,7 +252,7 @@ export const LabHero = () => {
 
             <div className="relative grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3 lg:gap-4 max-w-md mx-auto lg:max-w-none">
               {collageItems.map((item, i) => (
-                <ShimmerCard key={item.id} item={item} delay={0.1 + i * 0.08} onTap={() => handleCardTap(item.id)} />
+                <ShimmerCard key={item.id} item={item} delay={0.1 + i * 0.08} priority={i === 0} onTap={() => handleCardTap(item.id)} />
               ))}
             </div>
 
@@ -281,7 +290,7 @@ export const LabHero = () => {
                 {/* Image */}
                 <Image 
                   src={expandedItem.image} 
-                  alt={expandedItem.subtitle || expandedItem.label || "Katalog Nimas Medika"} 
+                  alt={expandedItem.alt} 
                   fill 
                   sizes="(max-width: 768px) 100vw, 50vw" 
                   className="object-cover" 

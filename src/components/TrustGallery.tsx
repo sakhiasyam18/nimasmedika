@@ -51,8 +51,8 @@ const IMAGES = [
     ratio: "aspect-[16/9]", // wide landscape
   },
   {
-    src: "/images/jual jas dokter di madiun.avif",
-    alt: "Stok alat medis lengkap",
+    src: "/images/jual-jas-dokter-madiun.avif",
+    alt: "Lemari jas dokter di toko Nimas Medika Madiun",
     ratio: "aspect-[3/4]", // portrait
   },
   {
@@ -66,8 +66,8 @@ const IMAGES = [
     ratio: "aspect-[16/10]", // landscape
   },
   {
-    src: "/images/alat lab madiun.avif",
-    alt: "Konsultasi pelanggan",
+    src: "/images/alat-lab-madiun-nimas-medika.avif",
+    alt: "Perlengkapan gelas alat laboratorium di Nimas Medika Madiun",
     ratio: "aspect-[1/1]", // square
   },
 ];
